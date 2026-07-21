@@ -22,10 +22,6 @@ chatbot = ChatbotService()
 vad = VADService()
 # tts = TextToSpeechService()
 
-# =====================================
-# RECORD AUDIO
-# =====================================
-
 def record_until_enter():
     """
     Press ENTER to start recording.
@@ -70,10 +66,6 @@ def record_until_enter():
 
     return np.squeeze(audio)
 
-
-# =====================================
-# PROCESS AUDIO
-# =====================================
 
 def process_audio(audio):
 
@@ -125,10 +117,6 @@ def process_audio(audio):
     print("\n✅ Ready for next query")
 
 
-# =====================================
-# MAIN
-# =====================================
-
 def main():
 
     print("\n🎙 AI Voice Assistant Started")
@@ -146,10 +134,6 @@ def main():
 
         print("\n🛑 Assistant stopped.")
 
-
-# =====================================
-# ENTRY POINT
-# =====================================
 
 if __name__ == "__main__":
     main()
